@@ -1,0 +1,5 @@
+{
+    "makes": [
+        { "when": {"body_item": "golden_horse_armor" }, "make": "bike" }
+    ]
+}
