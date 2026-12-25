@@ -1,5 +1,12 @@
 {
     "makes": [
+        { 
+            "when": {
+                "body_item": "iron_horse_armor",
+                "body_custom_data": { "make": "jeep" }
+            },
+            "make": "jeep"
+        },
         { "when": {"body_item": "golden_horse_armor" }, "make": "bike" }
     ]
 }
