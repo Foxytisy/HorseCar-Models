@@ -1,6 +1,6 @@
 {
 	"name": "New Forsche WIP",
-	"model": "new_porsche.bbmodel",
+	"model": "test_porsche.bbmodel",
 	"textures": [
 		{ "texture": "car.png" }
 	],
