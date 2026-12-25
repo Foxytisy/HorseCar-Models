@@ -1,0 +1,17 @@
+{
+	"name": "New Forsche WIP",
+	"model": "new_porsche.bbmodel",
+	"textures": [
+		{ "texture": "car.png" }
+	],
+	"sounds": {
+		"engine": {
+			"volume": 1, "pitch": 1, "cylinders": 6, "unevenness": 1, "brightness": 1, "rasp": 0.22,
+			"exhaust_length": 0.85, "exhaust_echo": 0.55, "pops": 14, "howl": 1, "howl_pitch": 430
+		},
+		"horn": { "volume": 1, "notes": [415, 520], "brightness": 1, "attack": 0.011, "release": 0.022 },
+		"gear_lever": { "volume": 1, "pitch": 1, "ring": 1, "scrape": 1 },
+		"tires": { "screech": 1, "screech_pitch": 1, "gravel": 1, "rumble": 1 },
+		"wind": { "volume": 1, "brightness": 1, "gusts": 1, "starts_at": 35, "loudest_at": 250 }
+	}
+}
