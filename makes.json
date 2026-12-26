@@ -15,6 +15,7 @@
             "make": "jeep"
         },
         { "when": {"body_item": "golden_horse_armor" }, "make": "bike" },
+        { "make": "test_porsche" },
         { "make": "test_porsche" }
     ]
 }
