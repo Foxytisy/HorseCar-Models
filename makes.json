@@ -5,7 +5,7 @@
                 "body_item": "iron_horse_armor",
                 "body_custom_data": { "make": "jeep", "siren": true }
             },
-            "make": "jeep"
+            "make": "jeep_popo"
         },
         { 
             "when": {
