@@ -15,7 +15,13 @@
             "make": "jeep"
         },
         { "when": {"body_item": "golden_horse_armor" }, "make": "bike" },
-        { "make": "test_porsche" },
+        { 
+            "when": {
+                "body_item": "iron_horse_armor",
+                "body_custom_data": { "siren": true }
+            },
+            "make": "porsche_popo"
+        },
         { "make": "test_porsche" }
     ]
 }
