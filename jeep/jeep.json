@@ -2,7 +2,16 @@
 	"name": "Jeep",
 	"model": "jeep.bbmodel",
 	"textures": [
-		{ "texture": "green.png" }
+		{ "when": { "variant": "creamy" }, "texture": "yellow.png" },
+		{ "when": { "variant": "chestnut" }, "texture": "red.png" },
+		{ "when": { "variant": "brown" }, "texture": "blue.png" },
+		{ "when": { "variant": "black" }, "texture": "black.png" },
+		{ "when": { "variant": "gray" }, "texture": "gray.png" },
+		{ "when": { "variant": "dark_brown" }, "texture": "green.png" },
+		{ "when": { "type": "donkey" }, "texture": "gray.png" },
+		{ "when": { "type": "mule" }, "texture": "blue.png" },
+		{ "when": { "type": "zombie_horse" }, "texture": "green.png" },
+		{ "texture": "white.png" }
 	],
 	"sounds": {
 		"engine": {
